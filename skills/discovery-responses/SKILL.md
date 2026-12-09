@@ -1,16 +1,33 @@
 ---
 name: "discovery-responses"
-description: "The firm's system for discovery coming back in: answers and objections to interrogatories, requests for production, and requests to admit, delivered as a Word (.docx) file. Covers triage, objection discipline, privilege logs, verification, and supplementation. Use on respond to discovery, answer these interrogatories, draft objections, privilege log, deficiency letter, meet and confer, or supplementation. Companion to discovery-forms, which handles requests going out."
+description: "The firm's system for discovery coming back in: answers and objections to interrogatories, requests for production, and requests to admit, delivered as a Word (.docx) file. Starts on its own when a discovery set is placed in a project. Covers triage, objection discipline, privilege logs, verification, and supplementation. Use on DISCOVERY IN, respond to discovery, answer these interrogatories, draft objections, privilege log, deficiency letter, meet and confer, or supplementation. Companion to discovery-forms, which handles requests going out."
 ---
 
 # Discovery Responses
 
-**Version:** 2026-11-27. Discovery responses are now always delivered as a Word (.docx) file, with a fixed file name, so Fletcher can pull them up easily. Previous: 2026-11-12. Replaced the reference to a legal-formatting skill, which does not exist, with jackson-litigation-system Layer One. Wired the skill into matter-ledger, federal-practice-dsc, and litigation-document-profiles Profile 7. Previous: 2026-09-11. Bump this line (today's date plus a one-line note
+**Version:** 2026-12-09. Added the start-on-arrival procedure: when a discovery set is placed in a project, the first working draft is prepared without waiting to be asked. Previous: 2026-11-27. Discovery responses are now always delivered as a Word (.docx) file, with a fixed file name, so Fletcher can pull them up easily. Previous: 2026-11-12. Replaced the reference to a legal-formatting skill, which does not exist, with jackson-litigation-system Layer One. Wired the skill into matter-ledger, federal-practice-dsc, and litigation-document-profiles Profile 7. Previous: 2026-09-11. Bump this line (today's date plus a one-line note
 on what changed) whenever this file's substance is revised.
 
 Requests going out are drafting. Responses coming back are exposure. Almost every discovery sanction, waiver, and adverse inference in a civil case traces to something in the response set, and the work is tedious enough that the temptation to move fast is strongest exactly where care matters most.
 
 Confirm at the outset which rules govern, since the periods and the counting differ. State court runs under the SCRCP, federal under the FRCP, and workers' compensation under the Commission regulations. In a District of South Carolina case, read federal-practice-dsc for the local discovery rules before drafting. Route the response deadline through deadline-computation rather than assuming.
+
+## Start on arrival
+
+Standing rule, set by Fletcher on 2026-12-09: when discovery served on his client is placed in a project's knowledge or uploaded to a chat in the project, the work starts then. He should not have to ask for each step. A skill cannot watch a folder, so the start happens at the first chat in the project after the set arrives, or on the words DISCOVERY IN. At the start of any chat in a case project, if the project holds a set of interrogatories, requests for production, or requests to admit directed to the client that has no response draft on file, say so in one line and begin.
+
+On arrival, do these in one pass, without stopping for approval between them:
+
+1. Identify the set: who served it, on whom, what it contains, how many requests, the date and method of service as the certificate of service shows them. If the certificate is missing or the date is unclear, say so.
+2. Send the response date to deadline-computation, with the date and method of service, and report the date it returns marked "computed, verify." Flag requests to admit at the top of the reply in plain words, because a late answer to those carries a heavier consequence than a late answer to the rest. Do not state a response period from memory.
+3. Put the response date, a working date, and the five-day preparation note on the calendar list for Loretta, under the firm's calendar conventions. Do not create the calendar entry from inside a project chat unless Fletcher asks.
+4. Run Pass one, the triage, on the whole set.
+5. Draft the first working version of the responses under Passes two through four, using only facts already in the matter ledger and the project. Where the answer depends on something only the client knows, leave a bracketed blank. Never fill a blank with a guess.
+6. Draft the client questionnaire: one plain question for each blank, in the order of the requests, written so the client can answer by phone or in writing, with a list of the documents the client needs to gather. Draft the cover letter to the client under client-communications.
+7. Draft the verification page for the client's signature, unsigned and undated.
+8. Report: the set, the computed date, the count of requests answered, objected to, and left blank, the questionnaire, and what Fletcher must decide. Enter the set in the matter ledger's discovery tracker.
+
+The first working version is a draft for Fletcher. It is never served, and no objection in it is final until he has read it.
 
 ## Pass one: triage the whole set first
 
