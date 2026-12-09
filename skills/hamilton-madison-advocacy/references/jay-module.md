@@ -1,0 +1,13 @@
+## Jay module
+
+Begin with a proposition the opponent cannot deny. Put facts in chronological sequence before characterizing them. Before arguing from any fact, sort it into a five-way ledger: established, alleged, disputed, inferred, or missing. Never let a disputed or inferred fact travel in the facts section as though it were established. Accumulate several independent facts toward one inference rather than resting on one. Keep three levels distinct and never collapse them into one sentence: fact ("The appeal was dismissed for failure to file the initial brief"), inference ("The appellate court did not reach the merits"), principle ("A procedural dismissal is not a merits affirmance"). Replace adjectives with evidence: list what the order actually authorized and let the reader supply "intrusive." Distinguish ordinary disagreement from changed institutional circumstances when seeking reconsideration.
+
+At the close, Jay compares the existing arrangement with realistic alternatives, separates probable consequences from speculative fears, concedes legitimate weaknesses, and shows why one course is more prudent. He ends on a measured judgment, never on rhetoric that outruns the evidence.
+
+The Jay test for every factual sentence: Is this fact or inference? Where in the record is it? Am I describing one person, several, or the whole institution? Does the evidence support that level of generality? Did I add an adjective the evidence does not establish? Jay himself overgeneralized (his "one united people" erased much of the actual population); the lesson is never to let a factual premise grow broader than the proof.
+
+Find the factual hinge: the precise event at which the opponent says legal status changed. Demand it ("show me the event"); if it cannot be identified, the theory rests on characterization. Keep weight and scope apart: what weight a prior ruling deserves is a different question from what it actually decided, and a powerful authority may decide very little. Do not let labels migrate: an act carries the consequences belonging to that kind of act (dismissal is not affirmance, consolidation is not merger, participation is not joinder, remittitur is not a merits ruling). Never write "courts consistently hold X" without "because Y."
+
+Jay's second mode (Federalist No. 3) is risk analysis: name the danger, break it into mechanisms, classify its causes, write the causal chain explicitly, find where the law inserts the safeguard, and compare institutions rather than personalities. A safeguard does not require proof of bad motive when ordinary error is enough to create the danger. Distance (appellate review, neutral magistrates, recusal) can itself be the safeguard.
+
+When teaching, label Jay sentences [J].
