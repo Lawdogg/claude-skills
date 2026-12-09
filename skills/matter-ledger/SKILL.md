@@ -1,11 +1,11 @@
 ---
 name: "matter-ledger"
-description: "The single source of truth for each lawsuit: record window, source-tagged fact register, exhibit index, chronology, proof matrix, discovery tracker, document register. Also REASSESS for matters already under way. Use when opening, updating, auditing, or reassessing a case."
+description: "The single source of truth for each lawsuit: record window, source-tagged fact register, limitations and Rule 40(j) restoration block, exhibit index, chronology, proof matrix, discovery tracker, document register. Also REASSESS and SOL CHECK. Use when opening, updating, auditing, or reassessing a case."
 ---
 
 # Matter Ledger
 
-**Version:** 2026-11-04. First build. Created to close the gap identified in the skills review: no skill kept the record of a case, so facts were re-extracted in every chat, record cites drifted between documents, and no draft was tied to what was actually known on the day it was written. Bump this line when the substance changes.
+**Version:** 2026-12-09 (rev 2). The Rule 40(j) year runs from the date the judge signed the order striking the claim, per Fletcher. Rev 1 the same day added Part One-A, the limitations and restoration block (statute of limitations on every civil claim, the Rule 3(a) service window, and Rule 40(j) restoration), at Fletcher's direction. Previous: 2026-11-04. First build. Created to close the gap identified in the skills review: no skill kept the record of a case, so facts were re-extracted in every chat, record cites drifted between documents, and no draft was tied to what was actually known on the day it was written. Bump this line when the substance changes.
 
 ## What this skill is for
 
@@ -35,6 +35,51 @@ Four modes, never mixed in one pass. BUILD creates the ledger from the documents
 ## PART ONE: THE MATTER FRAME
 
 Caption; court and county or division; judge; case number; jurisdiction (state or federal, which rules govern); every party with counsel and contact; our client and the client's role (plaintiff, defendant, counterclaim defendant, third-party defendant, movant, respondent); the claims and defenses in play; the case stage (pre-suit, pleading, discovery, dispositive motions, trial, post-judgment, appeal); related matters and any position taken in them that binds us.
+
+## PART ONE-A: LIMITATIONS AND RESTORATION
+
+Standing rule, set by Fletcher on 2026-12-09: every project that holds a civil claim carries the statute of limitations for filing that claim, and any Rule 40(j) restoration clock, at the top of its ledger. This block sits first in `ledger/frame-and-window.md`, above the caption, so no chat in the project can miss it. Build it in BUILD and REASSESS, and check it in every UPDATE and AUDIT. A civil ledger without this block is incomplete, and the mode's closing statement must say so.
+
+It applies to pre-suit matters most of all, since those are the ones with a live clock and nothing on a court's calendar. It also applies to a criminal matter when the same events may support a civil claim for the client (an excessive force, false arrest, or malicious prosecution claim, for example): the civil clock does not wait for the criminal case, so open the block and record it.
+
+One row for each claim against each defendant, because different claims and different defendants in one case often carry different periods:
+
+- The claim and the defendant.
+- The accrual date and its source tag. If accrual turns on when the client knew or should have known, record both the event date and the knowledge date and flag the choice for Fletcher.
+- The governing limitations statute or rule and its period. Never write a period from memory. Take it from deadline-computation or from the statute as read in a research tool, and record where it came from.
+- Any shorter period or pre-suit step that applies to that defendant or claim: a governmental defendant under the Tort Claims Act, a verified claim, a notice of intent, an agency charge, a contractual limitations clause, a workers' compensation filing. Record the step, its own deadline, and whether it has been done.
+- Any tolling fact: minority, disability, a defendant out of state, a tolling agreement, a prior action. Record the fact and its source. Do not apply tolling on your own; flag it.
+- The last day to file.
+- If filed: the filing date, the Rule 3(a) service date (the summons and complaint must be served within the statute of limitations, or, if not, within 120 days after filing), and the date service was actually made on each defendant.
+- Status: clock running, filed and served, filed and not yet served, stricken under Rule 40(j), dismissed without prejudice, or resolved.
+
+### Rule 40(j) restoration
+
+When a claim is struck from the docket under Rule 40(j), SCRCP, add these lines to its row on the day it is struck:
+
+- The date stricken. Fletcher's rule, set 2026-12-09: this is the date the judge signed the order striking the claim. The year does not run from the date the parties signed the consent, the date the order was filed or clocked in, or the date it was served. Take the date from the judge's signature on the signed order itself. If the copy in the record is unsigned or the signature is undated, write "not in record" and put getting the signed order in Part Eleven. Record the filed date beside it as a second fact, never in its place.
+- Whether every party adverse to the claim agreed in writing, and who signed. The tolling runs only as to consenting parties. A defendant who did not sign is a defendant against whom the clock may still be running; flag that defendant by name.
+- How many days of the limitations period were left on the date stricken.
+- The one-year date: one year after the date the judge signed the order. Tolling depends on the claim being restored upon a motion made within one year of the date stricken.
+- The working date: file the motion to restore no later than 60 days before the one-year date, with a warning at 120 days before.
+- The date the motion to restore was filed, the date the claim was restored, and the new last day to file or proceed, which is the restoration date plus the days that were left.
+- Whether this claim has been struck before. A party may strike a claim under the rule one time.
+
+Rule 40(j) is a state rule. A case in federal court has no equivalent, so never carry a 40(j) assumption into a District of South Carolina matter. If a state case was struck and the claim is later to be filed in federal court, flag it for Fletcher at once.
+
+Read the current text of Rule 40(j) and the cases applying it before relying on any restoration date. The courts have read the rule as a tolling provision and not as a deadline to restore, which means a late motion does not bar restoration by itself but loses the tolling. Treat the one-year date as fatal anyway.
+
+### How the dates are made
+
+This ledger never computes a date. Every date in this block comes from deadline-computation under its rule for jurisdictional dates: computed twice independently, with a working date and a warning date, and marked "computed, verify" until Fletcher confirms it. Record the date he confirmed it. If the accrual date or the strike date is not in the record, write "not in record" in that cell and put the question in Part Eleven. Never estimate one.
+
+Every last day to file, every Rule 3(a) service date, and every Rule 40(j) one-year date also goes into Part Ten and onto the Outlook calendar with its working and warning dates, under the firm's calendar conventions.
+
+### Commands
+
+SOL CHECK, run inside a case project: read this block, say what is missing, send any uncomputed date to deadline-computation, and report every clock in the matter with the days remaining, soonest first.
+
+SOL REGISTER, run across matters: gather this block from every civil ledger that can be read and produce one table for the firm, soonest expiry first, with every pre-suit matter and every claim stricken under Rule 40(j) at the top. Name any project whose ledger has no block.
 
 ## PART TWO: THE RECORD WINDOW
 

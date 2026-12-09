@@ -1,11 +1,11 @@
 ---
 name: "bill-tracker"
-description: "Tracks the firm's and Fletcher's recurring bills and expenses from scanned bills: utilities, water, car payments, credit cards, rent, insurance. Use on BILL ENTRY, BILLS DUE, MARK PAID, BILL CHECK, MONTHLY BILLS, or any scanned or uploaded bill."
+description: "Tracks the firm's and Fletcher's recurring bills and expenses from scanned bills and from bill entries Loretta puts on the calendar: utilities, water, car payments, credit cards, rent, insurance. Use on BILL ENTRY, BILLS DUE, MARK PAID, BILL CHECK, MONTHLY BILLS, or any scanned or uploaded bill."
 ---
 
 # Bill Tracker
 
-**Version:** 2026-12-09. First version. Bump this line with the date and a one-line note whenever the substance changes.
+**Version:** 2026-12-09 (rev 2). Added bills that Loretta places on the Outlook calendar as a second source. Previous: 2026-12-09, first version. Bump this line with the date and a one-line note whenever the substance changes.
 
 ## What this is
 
@@ -107,6 +107,21 @@ A month-end summary for the month named (the month just ended if none is named):
 ### ADD EXPENSE
 
 For a one-time expense that needs to be paid but is not a recurring bill (a court reporter invoice, an expert's bill, a repair). Enter it on the Bills sheet the same way, with "one-time" in the notes. If the expense is a cost in a client matter, record the matter name in the notes so it can be billed or recovered, and remind the user that client cost entries also belong in NEOS.
+
+## Bills on the calendar
+
+Ms. Loretta sometimes puts a bill on the Outlook calendar instead of scanning it, or as well as scanning it. The calendar is a second source, and the tracker stays the single record.
+
+On BILLS DUE, BILL CHECK, and MONTHLY BILLS, also search the fsmith@piedmontlegal.com Outlook calendar for bill and payment entries in the period being reported (a payee name such as a utility, water, power, phone, rent, insurance, car payment, or credit card, or words such as bill, payment, due, or pay). Then:
+
+- A calendar bill that matches a tracker row (same payee, same due date or within a few days) is one bill. Report it once.
+- A calendar bill with no tracker row is reported as "on calendar only." Add it to the Bills sheet with whatever the entry states, put "from calendar, no scan" in the notes, set the status to Needs review if the amount is missing, and ask Loretta to scan the bill.
+- A tracker bill with a due date and no calendar entry is fine. Do not create calendar entries for bills unless Loretta or Fletcher asks for that.
+- If the calendar and the tracker disagree on the amount or the due date, say so and show both. Do not pick one.
+- A recurring calendar entry (the same bill every month) tells you the usual due day. Record it on the Payees sheet. Do not enter future months as bills until each bill arrives or its date comes within the look-ahead.
+- Marking a bill paid in the tracker does not change the calendar. Never edit or delete Loretta's calendar entries.
+
+If the calendar cannot be reached in the session, say so and report from the tracker alone.
 
 ## Reading scans
 
