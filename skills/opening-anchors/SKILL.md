@@ -55,6 +55,7 @@ Anchors may be stacked. Yeoman stacks six in one opening (dateline, question, so
 - The narrator needs an occasion to describe himself. Give the scene a reason for him to notice his clothes, his meal, his sign, his hands. No mirror gazing without cause.
 - A narrator who answers an accusation nobody made reveals his history. Use one such defensive line and no more.
 - End the paragraph on a short flat sentence after a long one.
+- Weather may also be false: a storm that exists only inside the narrator (drink, fear, grief). The real threat then comes from where he is not looking. See thriller-cold-open, Engine B.
 
 ## Yeoman's Four Jobs
 
@@ -118,6 +119,7 @@ Report in plain paragraphs, in this order.
 - swain-scene-engine governs scene and sequel. The heartbeat test is the quick version of the same idea.
 - bell-scene-chords governs the hook, intensity, and prompt of a full scene. This skill covers only the opening page.
 - greenville-as-character governs Greenville detail used in the Reputation and Arrival anchors.
+- thriller-cold-open governs a full thriller prologue or first chapter: the operation engine (Hood), the doomed-man engine (Hunter), and the loaded last line. When the opening runs longer than a page and ends on an irreversible act, hand off to it and keep the ledgers here.
 
 ## House rules
 
