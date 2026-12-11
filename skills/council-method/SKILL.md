@@ -1,12 +1,13 @@
 ---
-name: council-method
-description: "Convene a multi-voice council to pressure-test a decision or critique a draft, then synthesize one recommendation and one concrete next step. Voices with different priors take positions, clash on named axes, and run a blind-spot review before converging. Four councils: Fiction (Architect, Voice, Reader's Advocate, Theme Keeper) for story craft; Nonfiction (Argument-Builder, Scene-Maker, Skeptical Editor, Audience Translator) for memoir, op-ed, and argument; Legal Memorandum (Advocate, Adversary, Bench, Verifier) for briefs and motions; and the Supreme Court Bench (Jackson, Scalia, Roberts, Kagan, Brennan, Sotomayor) for elite legal writing, run against a BriefCatch audit and the Jackson inevitability process. Use this whenever the user wants to stress-test, pressure-test, gut-check, red-team, or get other perspectives on a draft or decision; says \"convene the council,\" \"run the bench,\" or names a council; or pastes a brief, motion, chapter, op-ed, or argument asking whether it holds up. Trigger broadly."
+name: "council-method"
+description: "Convene a multi-voice council (Fiction, Nonfiction, Legal Memorandum, Supreme Court Bench) to pressure-test a draft or decision and give one recommendation and next step. Use on stress-test, red-team, convene the council, run the bench, DECISION for a quick pick among options, or WHATIF to play out a move's consequences."
 ---
 
 # Council Method
 
-**Version:** 2026-09-11. Bump this line (today's date plus a one-line note
-on what changed) whenever this file's substance is revised.
+**Version:** 2026-12-11. Added the DECISION and WHATIF trigger words (quick
+decision mode and consequences mode). Bump this line (today's date plus a
+one-line note on what changed) whenever this file's substance is revised.
 
 A council is a structured deliberation among several voices with genuinely
 different priors. They take positions, argue on named axes, run a review that
@@ -25,8 +26,9 @@ Convene a council when the user is weighing a decision with competing
 considerations, or when they hand over a draft and ask whether it holds up, what
 is wrong with it, or how to make it stronger. Typical triggers include a request
 to stress-test, pressure-test, gut-check, red-team, or get several perspectives;
-an explicit instruction to convene the council or run the bench; or a draft
-brief, motion, chapter, op-ed, or argument submitted for critique. Reach for a
+an explicit instruction to convene the council or run the bench; the trigger
+word DECISION or WHATIF, described below; or a draft brief, motion, chapter,
+op-ed, or argument submitted for critique. Reach for a
 council even when the word "council" never appears, so long as the underlying
 task is choosing between options or testing whether something persuades.
 
@@ -66,6 +68,27 @@ argument and memoir, Legal Memorandum for everyday brief and motion work, and
 the Supreme Court Bench when an elite critique of legal writing is wanted or the
 Justices are named. When the domain is ambiguous, ask which track the work
 belongs to before convening, since the standards do not cross-apply.
+
+## Trigger words: DECISION and WHATIF
+
+DECISION is the quick decision mode. The user lays out a choice and its
+options, and the council, picked by domain as above, runs the same five-step
+arc in short form. Positions run one or two sentences each, the clash weighs
+the options on named axes, and the blind-spot review is a single line. The
+verdict is one pick, not a ranking, with the deciding consideration, followed
+by the one thing to do first. If the options are not stated, ask for them
+before convening.
+
+WHATIF is the consequences mode. The user names a move or scenario, such as
+filing the motion now, taking the plea, or cutting a chapter, and the council
+is again picked by domain. Each voice's position is its forecast of what the
+move sets in motion. The clash plays out the likely chain of consequences three
+ways: best case, worst case, and most likely. The blind-spot review names the
+hinge point, the one link where the chain could break, and what would show
+which way it is breaking. The verdict says make the move, hold it, or change
+it, and the one thing to do first is aimed at the hinge. On legal matters the
+chain is a forecast, not a promise of how a court will rule, and any deadline
+or authority it rests on must still be verified.
 
 ## Output format
 
