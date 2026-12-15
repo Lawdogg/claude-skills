@@ -2,7 +2,7 @@
 
 Private backup and version history of the skills built for the law practice and the books. Each skill sits in its own folder under `skills/`. The file named `SKILL.md` inside each folder is the skill itself.
 
-Snapshot taken 2026-12-15. 74 skills.
+Snapshot taken 2026-12-15. 75 skills.
 
 | Skill | What it does | Last updated |
 |---|---|---|
@@ -53,6 +53,7 @@ Snapshot taken 2026-12-15. 74 skills.
 | [middle-engine](skills/middle-engine) | Act Two engine from James Scott Bell's Middles chapter: the three deaths, opposition, adhesive, stakes outline, tension stretching, and fixes for a sagging or overweight middle. Use when planning, drafting, or auditing a novel's middle or a scene that feels slack. | 2026-10-31 |
 | [neos-case-management](skills/neos-case-management) | NEOS case-management support for Fletcher Smith's firm. Use whenever the user mentions NEOS, asks for an intake summary or new-client memo, a case note or status note, help organizing or labeling documents into folders and tags, a file opening checklist, or a file closing checklist. Trigger broadly on intake, "new matter," "open a file," "close the file," "case note," and document-organization requests. | 2026-11-13 |
 | [novel-architecture](skills/novel-architecture) | Book-level planning: Meredith, Weekend Novelist kit, Frey step sheet, wire ledger, Rand seed, Marshall plan (cast roles, viewpoint weaving, section budget, three surprises, endgame), Field sequence map, scene chains (drivers, starting pistol). Use to plan, size, weave, or audit a novel, or on SEQUENCE MAP, SEQUENCE CHECK, SCENE CHAIN, DRIVER TEST, ROLL CALL, or FILL THE GAP. | 2026-12-15 |
+| [novel-go-to](skills/novel-go-to) | The short working set of fiction skills for writing a novel, in order, and the on-request check of whether that set should be strengthened. Use on GO-TO, WHAT NEXT, STRENGTHEN CHECK, SWAP, 'which skills do we use,' or when he is writing a novel and names no skill. | 2026-12-15 |
 | [opening-anchors](skills/opening-anchors) | Plans, drafts, and audits the opening of a novel, chapter, or scene: ten anchor formulas (Chandler's funnel and nine more), Yeoman's four jobs, and the heartbeat test. Use on OPENING ANCHOR, ANCHOR CHECK, OPEN IT THREE WAYS, HEARTBEAT TEST, TAG CHECK, or any first page. | 2026-12-09 |
 | [opposition-first](skills/opposition-first) | Drafts the adversary's strongest memorandum before Fletcher writes his own: their opposition to his planned motion, their motion against his client, or their reply. Use on OPPOSITION FIRST, MOTION SCAN, THEIR MOTION, THEIR OPPOSITION, THEIR REPLY, "draft the other side's memo first," or "what will they argue." | 2026-11-13 |
 | [page-at-a-time](skills/page-at-a-time) | Saunders's page-at-a-time reading of Chekhov: track the reader's mind, pins in the air, why-this-element tests, is it story yet. Use to audit a story, chapter, or memoir scene. | 2026-11-13 |
