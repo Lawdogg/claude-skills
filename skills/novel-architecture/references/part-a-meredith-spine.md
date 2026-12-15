@@ -278,3 +278,166 @@ open, how the chapter's end leads on, and any page with neither
 movement nor dialogue.
 
 ---
+
+### Craft tools from Chapters 5 through 9 (added 2026-12-15)
+
+The Instruments section above states these chapters as one-line rules.
+This section adds the working tools behind them, from a second read of
+Fletcher's scans of the chapters on plot, theme, description,
+exposition, narration and action, and characterization. Nothing above
+is changed. Meredith's own examples are not reproduced.
+
+**The four-sides table.** A short story may show one side of a
+character. A novel shows four sides of each lead. For every leading
+character keep a table: the four trait groups down the side (general,
+physical, personal, emotional) and, across, the trait and the chapter
+where the reader is shown it. A lead with an empty row is one-sided and
+is flagged. Notes on filling it:
+
+- General traits come in four kinds: universal, national, regional, and
+  group (profession, trade, calling). Universal traits are mentioned
+  only where the character lacks one. For the other three, the stock
+  association is the starting point for a minor character and the thing
+  to test or defy for a lead.
+- Physical traits earn their place two ways: the reader must be able to
+  picture the person, and a physical fact prepares a later act. If he
+  will lift something heavy in Chapter 30, the reader learns he is
+  strong before then. Log that as a wire.
+- Personal traits (social and ethical) sit on a line with an extreme at
+  each end and a middle between: proud, modest, humble. Place each lead
+  on his lines, and say where the character set against him sits.
+- Emotional traits grow from the other three: how he feels about where
+  he is from, what he does, how he looks.
+
+**Sixteen ways character is revealed.** Use as a count. For each lead,
+mark which the manuscript has used and where. House reading: a
+lead revealed by only two or three of these, or mostly by 13 through
+15, is thin.
+
+1. Conflict with his environment.
+2. Action, with the reader shown what he thought and felt just before
+   it. What tells the truth is the reflection that comes before the
+   act: an act on impulse proves little, an act frozen by fear proves
+   little, an act taken after he has weighed it and mastered the fear
+   shows who he is.
+3. Self-discovery: he judges himself by what he did, and it differs
+   from what he expected of himself.
+4. Motivated action: the reader can see why.
+5. Tags (the five kinds listed above). A tag with a motive behind it
+   does double work. The man who cracks his knuckles is marked; the man
+   who cracks them because it annoys his aunt is characterized.
+6. One dominant trait for each minor character. Working trick: until
+   the final draft, call a minor character by his trait ("Mr. Shiftless")
+   so the trait shows every time he appears.
+7. Contrast with another character. Contrast need not be opposites: two
+   brave men, one careful and one reckless, sharpen each other.
+8. Names: by association, by sound, or by irony. The Part F naming
+   check still applies.
+9. Conflict of any kind, since each complication tests the people in it.
+10. Moments of truth. A novel has many, and one final one that
+    outranks the rest, where the lead faces the truth about himself and
+    his group.
+11. Confession.
+12. A choice. Give him two courses and let him take one. A choice not
+    to speak counts.
+13. Exposition: someone says what he is like. The most direct and the
+    weakest; use where nothing else can serve.
+14. Description.
+15. Narration.
+16. Action. The four forms are nearly always mixed on the page.
+
+House note: number 12 is Part E's chooser-and-cost audit seen from the
+character side. A lead with no entries under 12 will also fail that
+audit. The primary contrast pair under 7 is his to name, as the
+Precedence section of SKILL.md says.
+
+**Where characters come from.** Life first, then other fiction, then
+nonfiction (biography, history, chronicle). Meredith's caution: a
+psychological study tempts the writer into a case history. Show what
+follows from the jealousy, not five thousand words on its cause. The
+Purpose sentence already says what the protagonist must be like when
+the book opens; read it for that before building him.
+
+**Description: eleven working rules.**
+
+1. A person, setting, place, or thing gets body through one or more of
+   the five senses.
+2. So does an event: the details move with the action in time order.
+3. So does anything else a character can sense, including ideas, time,
+   boredom, and emptiness.
+4. Four tests for any passage: brief, selective, precise, and with pull
+   on the imagination. If ten words allow two descriptive terms, those
+   two are chosen against the idea, attitude, and purpose of the book.
+5. Fix who is observing and why. Under a restricted viewpoint the
+   senses are that narrator's, moved by what he wants at that moment.
+6. One exact word beats a paragraph of near ones.
+7. Use all five senses. Drill: walk a block and write down what each
+   sense took in; then walk it again as a character in the book and
+   write what he would take in.
+8. Description is there to make the reader feel something. Decide what
+   before writing it.
+9. Rank the descriptive words: verbs, nouns, verbals, and adverbs carry
+   the picture, and adjectives come last. Audit use: in a passage that
+   feels soft, count each class. A passage where plain adjectives
+   outnumber verbs is flagged.
+10. Find the dominant impression: the one feature that strikes the
+    observer, or the one mood the thing gives off. Name it in a word
+    before describing anything, and let most of the details serve it.
+11. Description is often second-draft work. A first draft may carry a
+    marker ("describe the room") and move on.
+
+House note: on the page, chandler-craft's CDP and FSNDS govern. These
+rules are the planning check that runs before the CDP is written. The
+dominant impression named under rule 10 is the same impression the
+chandler-craft contradiction detail cuts against, so name it here and
+record it once.
+
+**Narration and action: additions.**
+
+- Why narration makes the implausible credible (the third use listed
+  above): when an event would have to be made unnaturally violent or
+  sudden to produce its result in a played scene, narrate it. Speed
+  lets the reader accept what he would doubt if he watched it.
+- The narrated-big-scene flag. A meeting of opposing forces that is
+  summarized ("they argued for several minutes") is a fault
+  Meredith finds often in student novels. Flag every one and say which
+  forces met.
+- Three kinds of big scene: movement only, movement with dialogue, and
+  dialogue only. A book that uses one kind throughout is noted.
+- What a big scene must leave behind: someone wins, loses, concedes,
+  is forced to decide, or learns something about himself, another
+  person, or the complication. If none of these happened, it was not a
+  big scene.
+- What each opponent wants of the force against him: to remove it,
+  overcome it, subdue it, or make peace with it. Name which for each
+  side before the scene is drafted.
+
+**Theme: two additions to Gate 6.**
+
+- Exaggeration. Theme comes through because the book overstates life,
+  as an editorial cartoon overstates the news to make its meaning
+  plain. Complications and character are both drawn larger than life,
+  and the truth lies in the insight behind the overstatement. Do not
+  flatten a complication because it "would not happen that way."
+- The sermon flag. A narrator or character who lectures the reader to
+  drive the theme home is flagged wherever it occurs. The cure is not a
+  better lecture; it is a clearer struggle between the two poles.
+
+**Drills, from the chapter exercises.** Each is done on the book in
+hand, one at a time, on his request.
+
+1. Write the four trait groups for the protagonist and name the source
+   of the character.
+2. Write one scene that shows a side of him through action, and one
+   that shows a side through self-discovery.
+3. Write one tag of each of the five kinds for one character, each with
+   its motive.
+4. Let the reader see the protagonist, a setting, a place, and a thing;
+   then add the other four senses to each; then name the dominant
+   impression of each in one word.
+5. Write one short passage meant to make the reader angry at something
+   seen, and one meant to please him with something heard.
+6. Find one stretch of dull action in the draft and turn it into
+   narration; find one narrated meeting of opposing forces and play it.
+7. Answer for the book: what in the environment generates good or
+   evil, which pole the protagonist carries, which wins, and why.

@@ -5,7 +5,7 @@ description: "Scene-by-scene control system for Fletcher's novels: annotates eve
 
 # Scene Ledger
 
-**Version:** 2026-11-27. The scene block gains one field, SEQUENCE, copied from the Field sequence map in novel-architecture Part H; the book frame, the audit, the booklet, Day One, the method roster, and the commands each gain one line for it. Nothing else changed. Previous: 2026-11-13b. The scene block gains three fields: REGISTER, ANOMALIES, and CHORD AND INTENSITY. Earlier the same day: added bell-scene-chords, story-components, and mask-engine to the precedence paragraph and to the roster of methods, so the ledger calls them and the method review can count them. Previous: 2026-10-31c. Added the reconciliation with existing skills, the COST, CDP, MUST NOT REVEAL, and METHODS fields, the seven-day production schedule (Part Ten), and the method tags with the method review (Part Eleven). Previous: 2026-10-31b. Added the time-and-address heading format, the room census with entrances and exits, the acquaintance record, the surveillance and camera ledger, the villain cleanup and torture ledger, and the Jack Spears series cast orders (Part Nine). First installed 2026-10-31.
+**Version:** 2026-12-15. The roster of methods in Part Eleven gains four entries so the method review can count them: scene chains (novel-architecture Part I), the Meredith craft tools, launches and the silent sequel (swain-scene-engine Part Twelve), and NORTAV (prose-mode-map). No field, command, or rule changed. Previous: 2026-11-27. The scene block gains one field, SEQUENCE, copied from the Field sequence map in novel-architecture Part H; the book frame, the audit, the booklet, Day One, the method roster, and the commands each gain one line for it. Nothing else changed. Previous: 2026-11-13b. The scene block gains three fields: REGISTER, ANOMALIES, and CHORD AND INTENSITY. Earlier the same day: added bell-scene-chords, story-components, and mask-engine to the precedence paragraph and to the roster of methods, so the ledger calls them and the method review can count them. Previous: 2026-10-31c. Added the reconciliation with existing skills, the COST, CDP, MUST NOT REVEAL, and METHODS fields, the seven-day production schedule (Part Ten), and the method tags with the method review (Part Eleven). Previous: 2026-10-31b. Added the time-and-address heading format, the room census with entrances and exits, the acquaintance record, the surveillance and camera ledger, the villain cleanup and torture ledger, and the Jack Spears series cast orders (Part Nine). First installed 2026-10-31.
 
 ## What this skill is for
 
@@ -239,14 +239,17 @@ Each tag names the author or system, the skill and part, the reason it was chose
 
 - Chandler (chandler-craft): CDP, the four-beat chapter, cost ledger, curtains, client interview, clue plants, and the other numbered parts.
 - McPartland and Boyer (chandler-craft Parts Twenty and Ten): register routing and the warm register.
-- Meredith (novel-architecture Part A; short-story-builder): causal chain, viewpoint, exposition, the first chapter, holding the reader.
+- Meredith (novel-architecture Part A; short-story-builder): causal chain, viewpoint, exposition, the first chapter, holding the reader, the four sides of a lead, the sixteen ways character is revealed, the dominant impression, the three kinds of big scene.
 - Ray and Remick, Frey, Rand, Marshall (novel-architecture Parts B, D, E, F): scene profile, step sheet and offstage track, plot-theme and chooser-and-cost, cast roles and surprises.
 - Field (novel-architecture Part H): the sequence map, the four anchor sequences, and the sequence check.
+- Scene chains (novel-architecture Part I): the starting pistol and roll call, motivating characters and the subtraction test, the goal-plan cycle, secondary goals.
 - Swain and Marshall (swain-scene-engine): scene and sequel, motivation and reaction units.
+- Rosenfeld and Ingermanson (swain-scene-engine Part Twelve): the launch route and technique, the silent sequel.
 - Bell (bell-checks, bell-scene-chords, middle-engine, pass-tracker): LOCK, doorways, the four chords, HIP, the read-on prompt, the intensity scale, stakes, adhesive, stretching the tension, the same-side scene, headlights.
 - Koontz by way of Bell (pass-tracker sentence-job map): threading exposition into an opening.
 - Connelly (connelly-procedural, autopsy-scene): cold open, anomaly ledger, institutional chorus, procedure as character, the autopsy engine.
 - Saunders (page-at-a-time): tracking the reader's mind page by page.
+- NORTAV (prose-mode-map): the mode card, beat codes, and lock-in. The beat map is a separate document; its codes are never typed into the manuscript or the working copy, so the stripping step in Part Eight has nothing new to remove.
 - Sellers (story-components): yearning plus obstacle, the four sentence types, scene ingredients, conflict-crisis-resolution, sound and rhythm.
 - Swain's masked viewpoint (mask-engine): a character working inside a borrowed identity, an undercover role, a false front, or a double.
 - House systems (power-and-submission, greenville-as-character, FSNDS): Fletcher's own engines for power scenes, place, and prose standards.

@@ -1,11 +1,11 @@
 ---
 name: "swain-scene-engine"
-description: "Swain scene and sentence engine, with Marshall's section mechanics. Use when planning, drafting, or auditing a scene, sequel, opening, climax, or ending; joining sections; dialogue mechanics, thought, background, or flashback; or on mention of Swain, Marshall, MRU, or pacing."
+description: "Swain scene and sentence engine, with Marshall's section mechanics and scene launches. Use when planning, drafting, or auditing a scene, sequel, opening, climax, or ending; launching or joining sections; dialogue mechanics, thought, background, or flashback; or on mention of Swain, Marshall, MRU, pacing, LAUNCH CHECK, or SILENT SEQUEL."
 ---
 
 # Swain Scene Engine
 
-**Version:** 2026-11-01. Added Part Eleven, Swain at work, from Fletcher's
+**Version:** 2026-12-15. Added Part Twelve, scene launches and shared sections: Rosenfeld's three launch routes and ten techniques, their fit with 10.2 and opening-anchors, the LAUNCH CHECK, and Ingermanson's one-section-two-readings rule with the SILENT SEQUEL plan line, from two web pieces on Fletcher's thumb drive. No existing Part was changed. Previous: 2026-11-01. Added Part Eleven, Swain at work, from Fletcher's
 PDF of Swain's novel *The Transposed Man* (1956): the chapter as a unit, the
 opening as executed, capability rules, the handler scene, the plant the
 experts cannot read, minor characters' return, the ending as executed, and
@@ -750,6 +750,133 @@ well as its strengths. Flag these in any audit:
 
 ---
 
+## PART TWELVE: SCENE LAUNCHES AND SHARED SECTIONS
+
+From two short web pieces saved in the file "Any story or novel is" on
+Fletcher's thumb drive: Jordan E. Rosenfeld's article on ten ways to
+launch a scene, and Randy Ingermanson's post of July 2, 2007, working
+through one chapter of his own in scenes and sequels. Stated in working
+terms; their examples are not reproduced. Lines marked house rule are
+not theirs.
+
+### 12.1 What a launch is
+
+Rosenfeld calls the start of a scene its launch, because many scenes
+pick up in mid-action or carry on from the last one, and "beginning"
+misleads. A launch is the place where the reader's attention is engaged
+again. Before writing one, answer two questions:
+
+1. Where did I leave these people in the plot, and what are they doing
+   now?
+2. What is the most important thing this scene has to reveal?
+
+### 12.2 Three routes, ten techniques
+
+**Action.** The sooner the act starts, the more push the scene has. An
+act takes time and has momentum; once begun it runs until it is done.
+The fault to watch is explaining an act before or while showing it.
+
+1. Go straight to the act. He jumps; he does not stand imagining the
+   jump.
+2. A large or surprising act at the launch opens more room in the scene
+   than a small one.
+3. The act must be in character. No hook bought by having a shy man
+   turn bold for one paragraph.
+4. Act first, thought after. If he is going to think, the act that
+   prompts the thought comes ahead of it.
+
+**Summary.** A launch is one of the easier places for a measured amount
+of narrative summary, provided the reader is not kept in it long. Her
+example gives one short paragraph and is in action by the next.
+
+5. Use it when playing the lead-in would take more room than the scene
+   can spare.
+6. Use it when the reader must have a fact before the action can mean
+   anything (someone has died, the war has started, the storm has come
+   through).
+7. Use it for a mind that cannot show itself in action or speech: a
+   small child, a very old or very sick person, someone silenced.
+
+**Setting.** Earned when the place will bear on the people or the plot.
+
+8. Give the lay of the land in specific things seen, so the reader can
+   move in it.
+9. Let the choice of detail set the tone for what is coming.
+10. Let the place carry what the character feels.
+
+### 12.3 How the routes sit with the rules already in force
+
+- 10.2 still holds whichever route is taken: section character, time,
+  and place inside the first paragraph, any offstage update, the goal
+  made plain early, and the conflict reached within a few paragraphs. A
+  route is a choice about what the first sentences are made of, not a
+  release from those requirements.
+- [[opening-anchors]] governs the first page of a book and chooses the
+  anchor and the wording for any opening he runs through it. Order of
+  work: pick the route here, then pick the anchor there. The route says
+  act, summary, or place. The anchor says which formula.
+- Technique 4 agrees with Part One: stimulus, then the response in its
+  order. The thought that follows the act is rendered under
+  chandler-craft, as physical fact wherever physical fact can serve.
+- Technique 10 is allowed only inside the opening-anchors Funnel rules:
+  the place carries mood by threat or by absence, never by a statement
+  of feeling, and weather may run against the mood as well as with it.
+  A sad man walking past sagging houses in the rain is the version to
+  distrust.
+- Technique 2 does not license a hook the chain has not earned. The act
+  is a step the step sheet already holds.
+- A summary launch is narration. Whether the lead-in should be played
+  instead is decided by the narrate-or-dramatize rule in
+  novel-architecture Part A.
+
+### 12.4 The launch check (house rule)
+
+Command: LAUNCH CHECK. For a chapter or a run of chapters, list each
+scene and sequel with its route (ACTION, SUMMARY, SETTING) and the
+technique number, then flag:
+
+- three launches in a row by the same route;
+- a summary launch longer than one paragraph before anything happens;
+- a setting launch in a place the reader has already been shown, with
+  nothing changed (10.12);
+- an act explained before it is shown;
+- an act at the launch that the character would not do.
+
+Flags only. No launch is rewritten in a check.
+
+### 12.5 One section, two readings
+
+From Ingermanson's worked example. When two characters share a section,
+it can be a scene for the one whose viewpoint it is and, at the same
+moment, the sequel of the other, who sits in it reacting to her last
+disaster and weighing what to do. Because the reader is not in her
+head, her reaction and dilemma are not stated. The reader, who was with
+her in the section before, supplies them.
+
+Two working rules follow.
+
+1. The same event can be written as a scene from one head or as a
+   sequel from the other. Choose the head whose story line is the main
+   one at that point in the book, even when that means writing a sequel
+   where a scene was available. His reason: early in a book the main
+   line needs the pages more than a subplot does.
+2. The silent sequel is planned, not left to luck. Add one line to the
+   scene plan:
+
+       SILENT SEQUEL: who; reacting to which disaster; the dilemma the
+       reader should infer; the one visible sign the viewpoint
+       character can perceive, whether or not he understands it
+
+House rules. The visible sign obeys 10.12: only what the viewpoint
+character could notice, in his idiom. If he is oblivious, he may notice
+without understanding, and the gap is the reader's pleasure. Which
+character holds the viewpoint in a shared section is decided under
+novel-architecture Part F3; this rule is one consideration there, not
+an override. A silent sequel does not excuse a missing sequel: if her
+decision matters to the chain, it is still shown or reported somewhere.
+
+---
+
 ## OUTPUT FORMATS
 
 ### PLAN
@@ -766,7 +893,9 @@ mystery.
 
 Add the Because and Therefore lines the step sheets already use, and for
 a book with several viewpoint characters, the time stamp and the join
-intended (Part Ten).
+intended (Part Ten). Where the launch route is in question, add one
+line: LAUNCH: route and technique number (Part Twelve). Where two
+characters share the section, add the SILENT SEQUEL line (12.5).
 
 ### AUDIT
 
@@ -804,3 +933,13 @@ The Transposed Man: the full text of the 1956 novel is in Fletcher's PDF
 and supplies Part Eleven. It is Swain's fiction, not his teaching, so Part
 Eleven records what he did and where it falls short of his own rules; it
 never overrides Parts One through Ten.
+
+Rosenfeld and Ingermanson: both are short web pieces saved in one of
+his compilation files, not books, and were read from his copy. The
+Rosenfeld article is complete in the file. The Ingermanson post is one
+worked example from a longer series on scenes and sequels; the rest of
+the series, and his article on the perfect scene that it refers to, are
+not in the file, and nothing from them is stated here. The other pieces
+in that compilation (a scene workshop, tense and viewpoint notes, a
+general how-to) add nothing to Parts One through Eleven and are not
+adopted.

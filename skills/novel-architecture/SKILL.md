@@ -1,11 +1,11 @@
 ---
 name: "novel-architecture"
-description: "Book-level planning: Meredith, Weekend Novelist kit, Frey step sheet, wire ledger, Rand seed, Marshall plan (cast roles, viewpoint weaving, section budget, three surprises, endgame), Field sequence map. Use to plan, size, weave, or audit a novel, or on SEQUENCE MAP or SEQUENCE CHECK."
+description: "Book-level planning: Meredith, Weekend Novelist kit, Frey step sheet, wire ledger, Rand seed, Marshall plan (cast roles, viewpoint weaving, section budget, three surprises, endgame), Field sequence map, scene chains (drivers, starting pistol). Use to plan, size, weave, or audit a novel, or on SEQUENCE MAP, SEQUENCE CHECK, SCENE CHAIN, DRIVER TEST, ROLL CALL, or FILL THE GAP."
 ---
 
 # Novel Architecture
 
-**Version:** 2026-11-27. Added Part H, the Field sequence map (kept in this file): the sequence as the layer between the act and the step, the four anchor sequences, the entry format, the tests, and the commands SEQUENCE MAP and SEQUENCE CHECK; hooks added at When to use, Precedence, the Parts table, Output formats, and Limits. No existing Part was rewritten. Previous: 2026-11-13b. The Part D step sheet entry gains two lines, REGISTER and PROCEDURE. Earlier the same day: precedence now names the skills installed after this one (bell-checks, middle-engine, scene-ledger, pass-tracker, bell-scene-chords, story-components, connelly-procedural, page-at-a-time). The Parts were split into reference files on the same date, text unchanged. Previous: 2026-11-01. Rebuilt Part B from a direct read of Ray and
+**Version:** 2026-12-15. Added Part I, scene chains (references/part-i-scene-chains.md): the pearl method, the ten scene-generating processes, the starting pistol and roll call, motivating characters and the subtraction test, the goal-plan cycle, secondary goals, the scene pile, and the commands SCENE CHAIN, DRIVER TEST, ROLL CALL, and FILL THE GAP, from the dictated plotting chapter on Fletcher's thumb drive. Part A gains a closing section, Craft tools from Chapters 5 through 9 (the four-sides table, sixteen ways character is revealed, eleven description rules, big-scene additions, two theme additions, drills); no existing line of Part A was changed. Hooks added at When to use, Precedence, the Parts table, Output formats, and Limits. Previous: 2026-11-27. Added Part H, the Field sequence map (kept in this file): the sequence as the layer between the act and the step, the four anchor sequences, the entry format, the tests, and the commands SEQUENCE MAP and SEQUENCE CHECK; hooks added at When to use, Precedence, the Parts table, Output formats, and Limits. No existing Part was rewritten. Previous: 2026-11-13b. The Part D step sheet entry gains two lines, REGISTER and PROCEDURE. Earlier the same day: precedence now names the skills installed after this one (bell-checks, middle-engine, scene-ledger, pass-tracker, bell-scene-chords, story-components, connelly-procedural, page-at-a-time). The Parts were split into reference files on the same date, text unchanged. Previous: 2026-11-01. Rebuilt Part B from a direct read of Ray and
 Remick, *The Weekend Novelist Writes a Mystery*, Introduction through
 Weekend 52 (the character work, the first and second draft procedures
 and budgets, the four-part opening choice, the key-scene jobs, onstage
@@ -61,7 +61,13 @@ and story lines, the three surprises, the worst failure, the point of
 hopelessness, the saving act, the wrap-up, or the order in which story
 lines resolve. Also use for Syd Field, a sequence or sequence map,
 the four anchor sequences, grouping chapters into named runs, or the
-commands SEQUENCE MAP and SEQUENCE CHECK.
+commands SEQUENCE MAP and SEQUENCE CHECK. Also use when he has a few
+scenes and no plot yet, when a stretch of the book needs more scenes,
+when the question is who is driving the story, or on any mention of
+pearls, scene chains, a starting pistol, motivating characters, the
+subtraction test, the four sides of a character, the dominant
+impression, or the commands SCENE CHAIN, DRIVER TEST, ROLL CALL, and
+FILL THE GAP.
 
 ## What this skill is for
 
@@ -150,6 +156,25 @@ It does not govern prose.
   chapter of a sequence, and [[scene-ledger]] copies the SEQUENCE line
   from the map and never groups scenes on its own.
 
+- Scene chains (Part I) work from the bottom up and add nothing to a
+  locked document. The scene pile is a workbench: every pearl is
+  PROPOSAL, the pile is kept in the order scenes occurred to him, and
+  story order is set only by writing the Gate 4 chain. A starting
+  pistol that opens the book is Meredith's initiating event read
+  another way, not a second event. The driver table extends Meredith's
+  chief motivating force to the other people whose goals steer; it
+  does not replace it. The subtraction test and Rand's chooser-and-cost
+  audit are both run, since they catch different faults. Marshall's
+  roles and driver status are two columns on one cast table. Scenes
+  offered to fill a gap are tagged BRIDGE and enter a locked step sheet
+  only on his ruling. [[middle-engine]] still tests the Act Two plan.
+- The Part A craft tools added 2026-12-15 are planning checks.
+  [[chandler-craft]] and FSNDS govern every sentence; the description
+  rules and the dominant impression are settled before the CDP is
+  written and never override it. [[prose-mode-map]], where installed,
+  reads the finished page for narrative distance and is not a planning
+  instrument.
+
 ## Canon rules
 
 - The author's decisions are the canon. Never invent canon and never
@@ -182,7 +207,7 @@ wrong version and a right version on his own material.
 
 ## Where the Parts live
 
-Split on 2026-11-13 so a planning task loads only the Part it needs. No Part was rewritten. This file holds the precedence, canon, and operating rules, the output formats, and the limits of the sources. Parts A through F are in the references folder. After naming the Part and the mode under the operating rule, read that Part's file in full before doing any work under it; where a task spans Parts, read each one. Never run a gate or an instrument from memory of its name.
+Split on 2026-11-13 so a planning task loads only the Part it needs. No Part was rewritten. This file holds the precedence, canon, and operating rules, the output formats, and the limits of the sources. Parts A through F and Part I are in the references folder; Part G is the bell-checks skill. After naming the Part and the mode under the operating rule, read that Part's file in full before doing any work under it; where a task spans Parts, read each one. Never run a gate or an instrument from memory of its name.
 
 | Part | File | Read it when |
 | --- | --- | --- |
@@ -193,6 +218,7 @@ Split on 2026-11-13 so a planning task loads only the Part it needs. No Part was
 | E: The Rand Seed | references/part-e-rand-seed.md | Testing the plot-theme, the seed, and whether the protagonist chooses the plot |
 | F: The Marshall Plan | references/part-f-marshall-plan.md | Sizing the book, cast roles, viewpoint rotation, story lines, section budget, the three surprises, the endgame |
 | H: The Field Sequence Map | This file, below the table | Grouping chapters into named sequences; SEQUENCE MAP; SEQUENCE CHECK |
+| I: Scene Chains | references/part-i-scene-chains.md | A few scenes and no plot; a thin stretch that needs scenes; who drives the story; SCENE CHAIN; DRIVER TEST; ROLL CALL; FILL THE GAP |
 
 ## PART H: THE FIELD SEQUENCE MAP
 
@@ -322,6 +348,18 @@ applies, not this Part.
   check, the H5 results, the strays and orphans by step number, then no
   more than five findings and a stop for his ruling.
 
+- Scene chains (Part I): for SCENE CHAIN, the driver table, the roll
+  call where there is a starting pistol, then the scene pile in the I8
+  format, all PROPOSAL, and a stop for his ruling before anything is
+  sorted. For DRIVER TEST, the driver table with the subtraction test
+  on each candidate, the count of drivers, the step where the lead
+  becomes one, the characters who are vital but not motivating, and no
+  more than five findings.
+- Craft tools (Part A, closing section): the four-sides table for each
+  lead with empty rows flagged; the sixteen-ways count with chapter
+  references; for a description audit, the word-class count and the
+  dominant impression named; the narrated-big-scene flags.
+
 Locate passages by chapter, scene name, and a quoted phrase of fifteen
 words or fewer. Be concrete: give percentages, chapter numbers, and word
 counts where a judgment about proportion is made.
@@ -367,3 +405,13 @@ be filled from the paper book. Field writes about screenplays; the
 sizing guide, the midpoint anchor, the act-break flag, and every rule
 tying the map to the step sheet are house rules. Nothing else of
 Field's (the paradigm in full, character, the scene) is stated here.
+Scene chains: the source is a dictated transcription of one chapter,
+labeled "plotting 4," made in 2015, with gaps where the typist could
+not hear a word. The author and title (apparently Aaron Allston,
+*Plotting: A Novelist's Workout Guide*) are CHECK. Of the ten
+scene-generating processes, only the starting pistol, motivating
+characters' goals, and secondary characters' goals are developed in
+those pages; the other seven are named and no more, and the readings
+given for them in I3 are house readings marked CHECK. The transcript
+breaks off in the middle of the secondary-character examples. The
+*Blood Kin* worked example is his illustration and is not stored here.
