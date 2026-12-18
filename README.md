@@ -2,11 +2,12 @@
 
 Private backup and version history of the skills built for the law practice and the books. Each skill sits in its own folder under `skills/`. The file named `SKILL.md` inside each folder is the skill itself.
 
-Snapshot taken 2026-12-18. 78 skills.
+Snapshot taken 2026-12-18. 79 skills.
 
 | Skill | What it does | Last updated |
 |---|---|---|
 | [administrative-practice-sc](skills/administrative-practice-sc) | Agency practice layer for South Carolina: DMV implied-consent hearings before OMVH, Administrative Law Court contested cases and appeals, SCDOT matters, Workers' Compensation Commission, Human Affairs Commission (Profiles A1 to A6). Use on any agency hearing, agency appeal, or claim filing. | 2026-11-05 |
+| [authorship-record](skills/authorship-record) | Keeps a chapter-by-chapter record of who wrote the words in each book (Fletcher or an AI) for Amazon KDP, Audible, copyright registration, and the author's note. Use on WHO WROTE IT, LOG IT, AUTHORSHIP REPORT, KDP ANSWER, COPYRIGHT ANSWER, AUTHOR NOTE, or FRESH REWRITE. | 2026-12-18 |
 | [autopsy-scene](skills/autopsy-scene) | Autopsy and morgue scene engine for Fletcher's fiction, built from The Black Echo morgue sequence and Chandler's approach funnel. Use for any autopsy, morgue, coroner, pathologist, tox, or second-autopsy scene. | 2026-11-13 |
 | [bell-checks](skills/bell-checks) | Four planning tests from James Scott Bell that extend novel-architecture: the LOCK premise sentence, the doorway test for act turns, secret and emotion-evoked cast columns, and the Morrell why letter. | 2026-10-31 |
 | [bell-scene-chords](skills/bell-scene-chords) | James Scott Bell's scene system from Plot & Structure Ch. 7: four chords, HIP (hook, intensity, prompt), read-on prompts, the 0-10 intensity scale with show and tell zones. Use to plan, audit, grade, or fix any scene or chapter, or to chart a novel's intensity. | 2026-11-13 |
