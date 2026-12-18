@@ -7,7 +7,7 @@ THE POWER AND SUBMISSION ENGINE
 
 A scene module for the Fletcher Smith Novel Development System.
 
-Version: 2026-10-16. Reinstalled from the August 27 session; every cross-reference to the McPartland layer now points to chandler-craft Part Twenty (formerly numbered Part Eighteen). Previous: 2026-08-27. Bump this line (today's date plus a one-line note on what changed) whenever this file's substance is revised.
+Version: 2026-12-18. Added Section Six, the calm ultimatum (the Melian scene), and checklist gate 17. Previous: 2026-10-16, reinstalled from the August 27 session; every cross-reference to the McPartland layer now points to chandler-craft Part Twenty (formerly numbered Part Eighteen). Previous: 2026-08-27. Bump this line (today's date plus a one-line note on what changed) whenever this file's substance is revised.
 
 Source text: John McPartland, I'll See You in Hell (Gold Medal, 1956), the Dornville sequence closing Chapter One and opening Chapter Two. Companion source to the Chandler material; where Chandler builds a character by inventory, McPartland builds one by measuring who bends.
 
@@ -115,6 +115,40 @@ Rule: Every line of dialogue in a purchased flashback must be readable twice: as
 
 Kin: chandler-craft Part Thirteen (the pre-announced cost). This is its retrospective twin.
 
+SECTION SIX: THE CALM ULTIMATUM
+
+Source: the Melian Dialogue in Thucydides, as summarized in Fletcher's scan of a lecture guide on strategy (Lecture 3) in the Ernest Hemingway project. This is the power scene with no hand raised. It is an alternative to the ladder of Section Two, never an addition to it in the same scene. Trigger words: MELIAN SCENE, CALM ULTIMATUM.
+
+Mechanism Nineteen: The Reasonable Offer
+The powerful side comes to the table, sits, and offers terms that sound fair: keep your house, keep your name, pay what is asked, and enjoy our protection. The offer is made politely and in full sentences. The reader should be able to see why a sensible person would take it.
+
+Rule: The powerful speaker never threatens in the first half of the scene. He lists benefits. Hold him to the two-attribute cap of the withheld antagonist. His courtesy is the description.
+
+Mechanism Twenty: Justice Ruled Out of Order
+The weaker side answers with right: fairness, the law, what is owed. The powerful side does not argue the point. He removes it from the table. Justice, he explains, is a matter between equals; between unequals there is what one can do and what the other must accept. He says this as a fact about the world, without heat, the way a clerk states a filing fee.
+
+Rule: One sentence, said once, in the speaker's ordinary working idiom, drawn from his own shelf (the banker's, the solicitor's, the chairman's). No dialogue tag carrying attitude. No reaction from the viewpoint character on the page. This is kin to the casual atrocity and counts against its cap.
+
+Mechanism Twenty-One: Weakness as the Reason
+The weaker side asks why so strong a party cannot simply let them be. The answer is the scene's hinge: because you are weak. If the small one is seen to refuse and go unpunished, every other holding will try it. The powerful man is not angry at the weaker party. He is thinking about his other accounts.
+
+Rule: Give the powerful side this reason and make it sound. The reader must believe he believes it. A Madison note from federalist-writing-craft supplies what incentive is working on him.
+
+Mechanism Twenty-Two: The Three Hopes
+The weaker side then names what it is counting on: that right will tell in the end, that luck may turn, that friends will come. The powerful side answers each in a line. Hope is expensive. Luck favors resources. Your friends are careful people.
+
+Rule: Three hopes, three short answers, no more. At least one of the hopes must remain open in the reader's mind when the scene ends, or the refusal that follows reads as stupidity.
+
+Mechanism Twenty-Three: The Flat Aftermath
+The weaker side refuses. The scene ends there, at the table. What follows is reported later, off the page of the scene, in one or two flat sentences of summary in the manner of the Flat Drop: what was taken, who was removed, who was put in their place.
+
+Rule: No violence inside the calm ultimatum. The consequence is delivered in a later chapter as record, not scene: an order, a notice, a docket entry, a line in the paper. Section Three does not apply.
+
+Mechanism Twenty-Four: The Price to the Powerful
+The second reading of the source is that this is the day the strong side forfeited its claim to lead. The act that keeps the other accounts in line also teaches every watcher what the strong side is.
+
+Rule: Schedule the cost in the step sheet as the ladder's repayment is scheduled: name the ally, juror, clerk, or congregation that turns because of this scene, and the chapter where it shows. One calm ultimatum per book.
+
 CHECKLIST
 
 Run at revision on every scene in which one character holds power over another. The chandler-craft Part Twenty checklist gates for the fused adversary, the chorus, the disproportionate object, the ladder of address, and the humiliation ledger run first; these are the additional gates.
@@ -135,6 +169,7 @@ Run at revision on every scene in which one character holds power over another. 
 14. If a casual atrocity appears, is it one sentence, untagged, unreacted to, and unexplained?
 15. Does the scene close on the antagonist's pleasure, in motion, with a number, within the Part Twenty cap of three boot curtains per book?
 16. Does every line in the purchased flashback carry a second meaning available only to the reader?
+17. If the scene is a calm ultimatum: is the offer fair-sounding, is justice dismissed in one untagged sentence, is weakness given as the reason, are there three hopes with one left open, is there no violence in the scene, and is the price to the powerful scheduled in the step sheet?
 
 ROUTING
 

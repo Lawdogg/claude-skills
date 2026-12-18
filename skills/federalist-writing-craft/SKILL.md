@@ -51,6 +51,20 @@ Theme. The recurring contradiction (a right honored in form and defeated in prac
 
 Guardrails for fiction: no [H]/[M] labels in prose, no eighteenth-century diction, no legal formatting, no lectures in dialogue. Run the Federalist pass as a structural note to the author, then hand drafting back to chandler-craft conventions.
 
+## Thucydides additions
+
+Added 2026-12-18 from Fletcher's scan of a lecture guide on strategy (Lectures 1 to 3, Thucydides and the Peloponnesian War) in the Ernest Hemingway project. These are four tools that sit beside the three instruments. They do not replace them. Trigger words: NET ASSESSMENT, ENDS AND MEANS, PAIRED SPEECHES, TWO READINGS.
+
+Net assessment. Before an op-ed argues, it weighs both sides honestly: what each has in strength and weakness, counted and uncounted (money and time, but also nerve, patience, and how much pain each can bear), and how those will meet. State your own side's weak point in the piece. A strength is often also the weak point: the sea empire that made Athens rich was also the thing an enemy could cut. Run this before Hamilton's step 2, so the concession is specific.
+
+Ends and means. Strategy is how a purpose is turned into action; tactics is how the action is carried out. A plan can be carried out brilliantly and still be the wrong plan. For any policy piece ask: what is the purpose, does this action serve it, and how does it end, with what better state of things afterward? Watch for the overreach that follows a win, when the side that could have settled asks for more.
+
+Paired speeches. Thucydides lets each side's best speaker lay out his own count before the fighting starts, the hopeful one and the wary one, and events judge them. In an op-ed, give the other side its speech in full before answering. In fiction, give two characters opposed forecasts early and let the plot rule between them; neither should be a fool.
+
+Two readings. One hard episode can be read two ways: as proof that power decides and justice is for equals, or as the moment a people lost its claim to lead by acting that way. When a piece turns on such an episode, present both readings fairly before choosing, and say what in the facts favors each.
+
+Motive check. Thucydides names three things that move a state: fear, honor, and interest. Set these beside Madison's question about tendency and incentive when explaining why an official or an institution acted. The Melian scene itself, the calm ultimatum, lives in power-and-submission Section Six.
+
 ## Style
 
 No em dashes. Full paragraphs. Lead with substance. Give multiple examples when teaching a move, since he learns best from repetition.
