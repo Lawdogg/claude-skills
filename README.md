@@ -2,7 +2,7 @@
 
 Private backup and version history of the skills built for the law practice and the books. Each skill sits in its own folder under `skills/`. The file named `SKILL.md` inside each folder is the skill itself.
 
-Snapshot taken 2026-12-18. 79 skills.
+Snapshot taken 2026-12-20. 80 skills.
 
 | Skill | What it does | Last updated |
 |---|---|---|
@@ -75,6 +75,7 @@ Snapshot taken 2026-12-18. 79 skills.
 | [sc-office-triage](skills/sc-office-triage) | On-demand office command center and email triage for Fletcher Smith's South Carolina solo practice. Use whenever the user asks to triage the inbox or the day, run the command center, asks "what's on deck" or "what needs attention," reviews a batch of emails or court notices, asks for a reply to an email, or wants NEOS-ready status notes built from the day's traffic. Complements the scheduled morning-legal-brief task; this is the on-demand, deeper version the user runs mid-day or on a specific batch. | 2026-11-13 |
 | [scene-ledger](skills/scene-ledger) | Scene-by-scene control system for Fletcher's novels: annotates every scene (time, address, room cast, entrances, who knows whom, goal, conflict, ending, link, Field sequence) and tags each prose unit with the author method in use; tracks surveillance, cameras, cleanup killings, and the Jack Spears cast; runs the seven-day schedule; audits; prints a booklet; strips at completion. | 2026-12-15 |
 | [short-story-builder](skills/short-story-builder) | Builds, arranges, and audits short stories by the Meredith and Fitzgerald complication method, with an optional Field sequence overlay. Use when starting, outlining, plotting, drafting, fixing, or reviewing a short story. | 2026-11-28 |
+| [show-dont-tell-pass](skills/show-dont-tell-pass) | Show-don't-tell revision passes by questions and sentence patterns, from Smailes's Writing Manual. Use on SHOW PASS, CAMERA PASS, TELL FLAGS, EMOTION PITCH, THOUGHT CHECK, THREE SOURCES, DESCRIPTION BUDGET, RED SHIRT CHECK, CLUE LADDER, PATTERN, PATTERN BANK, or SUGGEST. | 2026-12-20 |
 | [solicitor-docket-monitoring](skills/solicitor-docket-monitoring) | Checks the SC Judicial Department's Public Index (Greenville, York, Spartanburg, and Cherokee Counties, plus any other county with a matter) for new docket events on Fletcher's criminal matters in General Sessions and Magistrate/Summary Court, calendars them, and produces a daily briefing. | 2026-12-09 |
 | [standards-of-review](skills/standards-of-review) | Standards of review as strategy: the Pass 1 matrix, climbing the ladder to legal error, one motion with several standards, Rule 59 and 60, the Gardner bridge to federal construction, and a forum table. Use on any appeal or post-judgment motion. | 2026-11-22 |
 | [statement-questions-argument](skills/statement-questions-argument) | Protocols for the statement of the case (SC-1 to SC-14), questions presented (QP-1 to QP-10), and the argument (AR-1 to AR-10), from Pratt and Judge Fine. Use when drafting or auditing any of the three. | 2026-11-22 |
