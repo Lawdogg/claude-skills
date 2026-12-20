@@ -5,7 +5,7 @@ description: "Context transfer policy for Fletcher's chats. Moves live work from
 
 # Chat Handoff and Context Transfer
 
-**Version:** 2026-10-09. Widened from a rollover skill into a full context transfer policy: added the four-channel rule, the kinds of transfer, the file manifest, the verbatim block, the memory-refusal fallback, the pre-delivery test, the checkpoint mode, and the stale-brief and missing-file checks on resume. Bump this line (today's date plus a one-line note on what changed) whenever this file's substance is revised.
+**Version:** 2026-12-19. Added a GOAL line to the brief template and added links to the verbatim block. Prior: 2026-10-09. Widened from a rollover skill into a full context transfer policy: added the four-channel rule, the kinds of transfer, the file manifest, the verbatim block, the memory-refusal fallback, the pre-delivery test, the checkpoint mode, and the stale-brief and missing-file checks on resume. Bump this line (today's date plus a one-line note on what changed) whenever this file's substance is revised.
 
 Long working sessions degrade. Context fills, early detail gets crowded out, and the conversation starts drifting from decisions already made. The fix is to move the work deliberately instead of waiting for the session to fail. This skill governs every such move: closing one conversation cleanly, and opening the next one already oriented.
 
@@ -51,7 +51,7 @@ When Fletcher asks for a handoff, work in this order. The order matters because 
 
 **Third, build the file manifest.** List every document the next chat needs in order to do the next action: the current draft, the order being answered, the chapter under revision. For each, say where it lives (Project Knowledge, an attachment in this chat, a file delivered in this session, Drive, an artifact) and whether Fletcher must attach it again. If the current draft exists only in this conversation, deliver it as a file now. Name the version or pass so the wrong draft is not picked up.
 
-**Fourth, pull the verbatim block.** Some things are damaged by paraphrase: language Fletcher approved, a sentence or heading he locked, quoted record testimony with its cite, case numbers, dates, dollar figures, names and their spellings. Copy these exactly. Keep the block short and limit it to what the next action depends on.
+**Fourth, pull the verbatim block.** Some things are damaged by paraphrase: language Fletcher approved, a sentence or heading he locked, quoted record testimony with its cite, case numbers, dates, dollar figures, names and their spellings, and links (URLs, artifact links, docket or Drive links) exactly as given. Copy these exactly. Keep the block short and limit it to what the next action depends on.
 
 **Fifth, draft the brief.** Cap the prose sections around four hundred words; the file list and the verbatim block do not count against the cap. A brief that runs long defeats its own purpose, because the new chat spends its opening context reading a wall of text. Mark anything inferred rather than stated by Fletcher as an inference.
 
@@ -66,6 +66,7 @@ HANDOFF BRIEF
 Date: [date]
 Track: [legal or writing]
 Matter or project: [name]
+Goal: [one sentence on what the whole effort is trying to accomplish, in Fletcher's terms]
 Start the new chat in: [project name, or "no project"]
 Read first: [memory file paths, comma separated]
 Skills in play: [skill names the work has been running under]
@@ -89,7 +90,7 @@ FILES
 [Each document the next action needs: name, version or pass, where it lives, and "attach" if Fletcher must attach it to the new chat.]
 
 VERBATIM
-[Exact language, cites, numbers, dates, and names that must not be paraphrased. Omit the section if there is nothing.]
+[Exact language, cites, numbers, dates, names, and links that must not be paraphrased or retyped. Omit the section if there is nothing.]
 
 NOT IN MEMORY
 [Only if a memory write was declined or skipped: the durable facts the brief is carrying instead. Omit otherwise.]
