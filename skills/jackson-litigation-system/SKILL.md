@@ -5,7 +5,7 @@ description: "The complete litigation drafting system for Fletcher N. Smith, Jr.
 
 # The Jackson Litigation System
 
-**Version:** 2026-11-11. Conflict audit: one flag ([VERIFY]) and one status vocabulary (citation-verification) throughout; two-gate verification with Protege as the filing gate; precedence clause now names the Case Analysis and Synthesis Adjunct v1.1 and the Justice Jackson Writing Protocol, and states when councils convene inside the memo sequence. Previous: 2026-11-08. Synced with messing-advocacy: tiered ordering in Pass 1, Rule 7 consensus and see-also exceptions, affirmative openings for Modules 3 and 4, question-presented forms in Module 6, Summary of Argument, new Module 21 (nondispositive motions), court-rule override of formatting (14-point Fourth Circuit briefs). Previous: 2026-09-11. Bump this line (today's date plus a one-line note
+**Version:** 2026-12-21. Added the Gardner rule (federal construction of the South Carolina rules) and the no-concession rule for letters to opposing counsel, at the attorney's direction. Previous: 2026-11-11. Conflict audit: one flag ([VERIFY]) and one status vocabulary (citation-verification) throughout; two-gate verification with Protege as the filing gate; precedence clause now names the Case Analysis and Synthesis Adjunct v1.1 and the Justice Jackson Writing Protocol, and states when councils convene inside the memo sequence. Previous: 2026-11-08. Synced with messing-advocacy: tiered ordering in Pass 1, Rule 7 consensus and see-also exceptions, affirmative openings for Modules 3 and 4, question-presented forms in Module 6, Summary of Argument, new Module 21 (nondispositive motions), court-rule override of formatting (14-point Fourth Circuit briefs). Previous: 2026-09-11. Bump this line (today's date plus a one-line note
 on what changed) whenever this file's substance is revised, so a draft can
 be traced to the version of the system that produced it.
 
@@ -193,6 +193,16 @@ ones. When in doubt, omit the citation and flag the gap. Cite the
 single best authority per proposition, with pinpoint citations where
 possible. This prohibition takes precedence over every efficiency or
 act-when-ready instruction anywhere in this system.
+
+## The Gardner rule: federal construction of the South Carolina rules
+
+The Supreme Court of South Carolina has held: "Since our Rules of Procedure are based on the Federal Rules, where there is no South Carolina law, we look to the construction placed on the Federal Rules of Civil Procedure." Gardner v. Newsome Chevrolet-Buick, Inc., 304 S.C. 328, 330, 404 S.E.2d 200, 201 (1991). The attorney supplied this citation and the quotation was read against the opinion on December 21, 2026; Shepardize it before each filing like any other authority.
+
+Apply it this way on every South Carolina state-court matter. When a question turns on a South Carolina Rule of Civil Procedure and no South Carolina decision answers it, do not treat the point as open, weak, or conceded. First confirm that South Carolina has not spoken, and say so. Then find the federal decisions construing the matching Federal Rule, cite Gardner as the bridge in the sentence that introduces them, and argue from them. Compare the text of the two rules before relying on a federal case, because some South Carolina rules differ from their federal counterparts (for example, Rule 26(b)(1), SCRCP, still reaches matter relevant to the subject matter of the action); where the texts differ, say so and use the difference if it helps the client. Federal cases brought in through Gardner are persuasive, not binding, and are verified through the same two gates as every other authority.
+
+## No concession before the authority is checked
+
+In any letter, meet-and-confer response, or discovery dispute, never withdraw, narrow, or defer a request, a deposition topic, a claim, or a position because opposing counsel objects, until the authority on the point has been researched, including federal authority under the Gardner rule. If the research supports the client's position, hold the position and cite the authority. If a concession still looks wise after the research, do not write it into the draft; put it to the attorney as a recommendation, with the reason, and let him decide. Scheduling courtesies that give up nothing of substance (an alternate date, the order of witnesses, Bates references in place of re-production) may be offered.
 
 ## Verification architecture
 
